@@ -4,13 +4,13 @@ This document aims to help solve commonly-occurring problems by explaining the c
 
 ## Problem: Every web-page looks broken/doesn't load the CSS/looks like it's from the 90's.
 **Cause:** This is caused by one of two things: either the system's time is set incorrectly, or the Zscaler certificates aren't installed.  
-**Solution:** Reset system time, or install Zscaler certificates. 
+**Solution:** [Reset system time](https://github.com/jm-ceo/troubleshooting/wiki/Procedure:-Reset-system-time), or install Zscaler certificates. 
 
 ------
 
 ## Problem: I've installed the Zscaler certificates, but I still get certificate security/trust issues in Chrome/Firefox/Safari/IE.
 **Cause:** This is caused by the system time being incorrect.  
-**Solution:** Reset system time. 
+**Solution:** [Reset system time](https://github.com/jm-ceo/troubleshooting/wiki/Procedure:-Reset-system-time). 
 
 ------
 
