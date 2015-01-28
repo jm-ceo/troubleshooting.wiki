@@ -1,5 +1,3 @@
-# Problems and solutions
-
 This document aims to help solve commonly-occurring problems by explaining the cause and linking to the solution page.
 
 ------
